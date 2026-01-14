@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Google IT Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="hero section active" id="home">
+    <div class="container hero-content">
+      <div class="badge">Projet Étudiant — Google IT Support</div>
+      <h1 class="title">Quiz Google IT Support</h1>
+      <p class="subtitle">
+        Créé par notre équipe : Camila, Mouhinatou, Jess, Roodson, Ametepe et Hafsa
+      </p>
+      <button class="btn primary" id="startBtn">Commencer</button>
+      <div class="hero-cards">
+        <div class="mini-card">
+          <h3>5 questions</h3>
+          <p>Notions essentielles d’administration IT.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Rapide & clair</h3>
+          <p>Une question à la fois, feedback immédiat.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Design fluide</h3>
+          <p>Animations douces et interface intuitive.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="quiz">
+      <div class="container quiz-wrapper">
+        <div class="quiz-header">
+          <h2>À vous de jouer</h2>
+          <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <div class="progress-text" id="progressText">Question 1 sur 5</div>
+        </div>
+
+        <div class="card question-card" id="questionCard">
+          <div class="question" id="questionText"></div>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback"></div>
+          <button class="btn ghost" id="nextBtn" disabled>Question suivante</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="container results-wrapper">
+        <div class="card results-card">
+          <h2>Résultats</h2>
+          <div class="score" id="scoreText">0 / 5</div>
+          <p class="result-message" id="resultMessage"></p>
+          <button class="btn primary" id="restartBtn">Recommencer</button>
+        </div>
+
+        <div class="team" id="team">
+          <h3>À propos de notre équipe</h3>
+          <div class="team-grid">
+            <div class="card team-card">
+              <h4>Camila</h4>
+              <p>Coordination & documentation</p>
+            </div>
+            <div class="card team-card">
+              <h4>Mouhinatou</h4>
+              <p>Recherche & contenu</p>
+            </div>
+            <div class="card team-card">
+              <h4>Jess</h4>
+              <p>Design & expérience utilisateur</p>
+            </div>
+            <div class="card team-card">
+              <h4>Roodson</h4>
+              <p>Développement front-end</p>
+            </div>
+            <div class="card team-card">
+              <h4>Ametepe</h4>
+              <p>Tests & cohérence technique</p>
+            </div>
+            <div class="card team-card">
+              <h4>Hafsa</h4>
+              <p>Présentation & communication</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Projet étudiant — Google IT Support</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
